@@ -1,0 +1,6 @@
+services:
+  product-service:
+    build: .
+    container_name: product-service
+    ports:
+      - "8080:8080"

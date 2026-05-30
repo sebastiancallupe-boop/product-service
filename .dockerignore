@@ -1,0 +1,9 @@
+target/
+.idea/
+.vscode/
+*.iml
+*.log
+docx-render/
+*.docx
+~$*
+product-service-practice/
